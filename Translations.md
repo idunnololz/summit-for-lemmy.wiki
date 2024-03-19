@@ -18,3 +18,8 @@ To add translations for a particular language:
 
 - Context is usually given for the text so be sure to read those. If it's still unclear how the text is used and context is important, feel free to ping me in the comments on the translation page or on https://lemmy.world/c/summit.
 - Some text might contain weird words that start with a percentage sign (%) such as `%1$s`. These are placeholders are will be filled in by the app. For these strings, translate everything else and leave the placeholder text intact. Eg. if a sentence read "There are %1$s apples", the French translation might be "Il y a %1$s pommes".
+- Some text mentions "Keep short" in the context. This usually means that the text is used in a place where there is limited horizontal space and long text might be cut off. For these text, choose more concise translations over more descriptive ones.
+
+# How to reach me for help
+
+The easiest way to reach me is to create a post or comment on the Summit community on Lemmy here: https://lemmy.world/c/summit. Writing a comment on a release post is likely the fastest way to get in touch as these will generate notifications. I also do check at least once per day for new posts.
