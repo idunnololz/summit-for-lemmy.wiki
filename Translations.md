@@ -1,4 +1,4 @@
-*This is the help article on how to get started translating text for Summit for Lemmy.*
+*This is the help article on how to get started submitting translations for Summit for Lemmy.*
 
 At the time of writing, translations are primarily driven by the community. If you know a language other than English, want to support the app and don't mind donating a bit of your time consider becoming a translator.
 
