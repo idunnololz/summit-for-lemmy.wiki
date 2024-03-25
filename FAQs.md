@@ -8,5 +8,6 @@ Through my time as a software engineer, I've picked up a lot of habits and quali
 
 Another reason why Summit is closed source is because I want control over it's release and distribution. If Summit were to be open source I'm worried that it would be forked especially if I were to reject contributions to the source. If this happens it's very likely a community version of the app will be release which will mean losing control over the app's distribution.
 
+Making the source closed is the simplest solution to both of these concerns.
 
 
