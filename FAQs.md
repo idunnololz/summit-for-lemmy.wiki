@@ -1,4 +1,4 @@
-Why is Summit for Lemmy not open source?
+## Why is Summit for Lemmy not open source?
 
 Summit for Lemmy is closed source for a couple of reasons. The gist of it is that I want to maintain control of the distribution of the app and I also don't want people to modify it's source. The easiest way to accomplish both is to have it be closed source.
 
